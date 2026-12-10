@@ -6,7 +6,7 @@
       "name": "depbot-shepherd",
       "devDependencies": {
         "@himynameisdave/oxfmt-config": "1.1.0",
-        "@himynameisdave/oxlint-config": "2.3.0",
+        "@himynameisdave/oxlint-config": "2.4.0",
         "@types/bun": "1.4.5",
         "@types/node": "26.6.11",
         "oxfmt": "0.81.0",
@@ -20,7 +20,7 @@
   "packages": {
     "@himynameisdave/oxfmt-config": ["@himynameisdave/oxfmt-config@1.1.0", "", { "peerDependencies": { "oxfmt": ">=0.74.0 <1" } }, "sha512-RlT2gTZQtHt+5A3Yk0ogoIDfWo9/VtttIzhGyZRDscJAmzTMPyzpZCDA6xxThldYF7j8tUdCNGru5kK3vfjhjg=="],
 
-    "@himynameisdave/oxlint-config": ["@himynameisdave/oxlint-config@2.3.0", "", { "dependencies": { "eslint-plugin-bunisms": "0.11.0" }, "peerDependencies": { "oxlint": ">=1.90.0 <2", "oxlint-tsgolint": ">=7.0.2003" }, "optionalPeers": ["oxlint-tsgolint"] }, "sha512-kGMPwDOBtrGWi6EFFrxI/M4iMwpvw7ZlTYhuHo0s0g8ULmKJNnl8lsPT+VC1f2JDXXkomn72EvWzlXO1aKGFQQ=="],
+    "@himynameisdave/oxlint-config": ["@himynameisdave/oxlint-config@2.4.0", "", { "dependencies": { "eslint-plugin-bunisms": "0.11.0" }, "peerDependencies": { "oxlint": ">=1.96.0 <2", "oxlint-tsgolint": ">=7.0.2009" }, "optionalPeers": ["oxlint-tsgolint"] }, "sha512-31JOUK6yiFXg71WGcQhuv9Hx+xeeGl+7Xk0iLnjw0JYL246c1y7e1ubltmDUMfFpwQr8sdPQxyc7oSyFHqEtjA=="],
 
     "@oxfmt/binding-android-arm-eabi": ["@oxfmt/binding-android-arm-eabi@0.81.0", "", { "os": "android", "cpu": "arm" }, "sha512-wlb5bszpOCKBg52In0Hrqz8zdzjQ8hQtZjdnfC3rZp2ondwPqUwwXuBZku0h6FEvK08DnZhzztB+DvtmmHrByg=="],
 
